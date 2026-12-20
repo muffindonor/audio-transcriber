@@ -99,6 +99,14 @@ Firebase Firestore is used to manage and store user credentials, transcriptions,
 
 ---
 
+## Setup and Installation
+
+1. Run `npm install`.
+2. Copy `.env.example` to `.env` and fill in your AssemblyAI API key and Firebase project settings.
+3. Run `npm run dev`.
+
+---
+
 ## Usage
 
     Home Page:

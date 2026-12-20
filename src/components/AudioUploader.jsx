@@ -16,7 +16,7 @@ import LanguageSelector from './LanguageSelector';
 import { extractTitle } from '../utils/utils';
 
 // API configuration
-const API_KEY = "361415b9f3e244d5abc4def7278d3005";
+const API_KEY = import.meta.env.VITE_ASSEMBLYAI_API_KEY;
 const API_ENDPOINTS = {
   UPLOAD: 'https://api.assemblyai.com/v2/upload',
   TRANSCRIPT: 'https://api.assemblyai.com/v2/transcript'
